@@ -1,0 +1,11 @@
+{
+ "version": "9ff364ef6f6a",
+ "commit": "50d0529",
+ "species": "sp",
+ "built_at": "2026-12-20 02:22",
+ "sizes": {
+  "pathways.db": 3260416,
+  "expression.db": 937984
+ },
+ "repo": "Raico-lab/pathways_viewer_sp"
+}
